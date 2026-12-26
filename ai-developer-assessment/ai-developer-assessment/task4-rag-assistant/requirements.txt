@@ -4,3 +4,4 @@ langchain-chroma
 langchain-groq
 chromadb
 python-dotenv
+streamlit
