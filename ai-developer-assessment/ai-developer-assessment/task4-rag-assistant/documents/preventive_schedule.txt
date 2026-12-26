@@ -1,0 +1,7 @@
+Preventive Maintenance Schedule: Conveyor CB-200 (sample document)
+
+Daily: Visual check of belt for cuts and fraying, listen for unusual noise, check for vibration, test the emergency stop.
+Weekly: Check belt tension and tracking, clean rollers and pulleys.
+Monthly: Lubricate bearings, inspect roller alignment, check mounting bolts.
+Quarterly: Inspect motor, gearbox oil level and belt splice.
+Annually: Full overhaul inspection by a qualified technician.

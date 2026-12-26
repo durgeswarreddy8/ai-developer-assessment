@@ -1,0 +1,61 @@
+Discovered tools: sql_query, read_file, calculator, downtime_cost
+
+> sql_query {"query": "SELECT * FROM complaints WHERE priority = 'high'"}
+OK: {
+  "row_count": 3,
+  "truncated": false,
+  "rows": [
+    {
+      "id": 1,
+      "machine": "CNC-01",
+      "issue": "Spindle overheating",
+      "priority": "high",
+      "status": "open",
+      "reported_on": "2026-12-01"
+    },
+    {
+      "id": 2,
+      "machine": "PRESS-02",
+      "issue": "Hydraulic oil leak",
+      "priority": "high",
+      "status": "in_progress",
+      "reported_on": "2026-12-04"
+    },
+    {
+      "id": 5,
+      "machine": "CNC-02",
+      "issue": "Coolant pump failure",
+      "priority": "high",
+      "status": "closed",
+      "reported_on": "2026-12-15"
+    }
+  ]
+}
+
+> read_file {"filename": "maintenance.txt"}
+OK: MACHINE MAINTENANCE MANUAL (sample)
+
+Recommended inspection procedure:
+1. Isolate power and apply lockout/tagout.
+2. Check lubrication and hydraulic fluid levels.
+3. Inspect belts, hoses and seals for wear or leaks.
+4. Check spindle and motor temperatures after a test run.
+5. Record findings in the complaints database.
+
+Inspection interval: every 250 operating hours.
+
+
+> calculator {"expression": "10 * 1500"}
+OK: 15000
+
+> downtime_cost {"hours": 5, "cost_per_hour": 2000}
+OK: 10000.0
+
+> sql_query {"query": "DELETE FROM complaints"}
+ERROR: Error executing tool sql_query: Only SELECT queries are allowed.
+
+> read_file {"filename": "../.env"}
+ERROR: Error executing tool read_file: Access denied: path is outside the approved directory.
+
+> downtime_cost {"hours": -1, "cost_per_hour": 2000}
+ERROR: Error executing tool downtime_cost: Hours and cost per hour cannot be negative.

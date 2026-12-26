@@ -1,0 +1,17 @@
+Excerpts from live runs of `python client.py` with Groq (openai/gpt-oss-120b).
+Long tool output and answers are shortened.
+
+You: Show all maintenance complaints with high priority.
+2026-12-25 23:51:15,146 CALL sql_query {"query":"SELECT * FROM complaints WHERE priority = 'high';"}
+2026-12-25 23:51:15,146 OK sql_query -> {"row_count": 3, "truncated": false, "rows": [...]}
+Assistant: High-priority complaints: ID 1 CNC-01 Spindle overheating (open); ID 2 PRESS-02 Hydraulic oil leak (in_progress); ID 5 CNC-02 Coolant pump failure (closed).
+
+You: Read the maintenance manual and tell me the inspection procedure.
+2026-12-25 23:52:30,734 CALL read_file {"filename":"maintenance.txt"}
+2026-12-25 23:52:30,742 OK read_file -> MACHINE MAINTENANCE MANUAL (sample) ...
+Assistant: 1. Isolate power and apply lockout/tagout. 2. Check lubrication and hydraulic fluid levels. 3. Inspect belts, hoses and seals. 4. Check spindle and motor temperatures after a test run. 5. Record findings in the complaints database. Interval: every 250 operating hours.
+
+You: Calculate 10 hours of downtime at ₹1,500 per hour.
+2026-12-25 23:54:21,395 CALL calculator {"expression":"10 * 1500"}
+2026-12-25 23:54:21,411 OK calculator -> 15000
+Assistant: The cost for 10 hours of downtime at ₹1,500 per hour is ₹15,000.

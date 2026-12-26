@@ -1,0 +1,9 @@
+Machine Safety Instructions (sample document)
+
+Before maintenance: Stop the machine, switch off and isolate the power supply, apply lockout/tagout, release stored energy, and verify the machine cannot restart.
+
+Personal protective equipment: Wear safety shoes, gloves suited to the task and eye protection. Do not wear loose clothing or jewellery near moving parts.
+
+Guards: Never remove or bypass guards or emergency stops while the machine is running. Refit all guards before restarting.
+
+Emergency: In case of entanglement or injury, press the emergency stop, call for help and inform the shift supervisor immediately.

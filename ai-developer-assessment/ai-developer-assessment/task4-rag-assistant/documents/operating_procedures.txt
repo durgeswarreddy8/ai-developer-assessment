@@ -1,0 +1,7 @@
+Conveyor Operating Procedures (sample document)
+
+Start-up: Confirm guards are fitted, the belt is clear and no one is working on the conveyor. Sound the warning alarm, then start the conveyor empty and watch it run before loading.
+
+Loading: Load material evenly at the centre of the belt. Do not exceed the rated load.
+
+Shutdown: Stop feeding material, let the belt clear, then press stop. Record any abnormal noise, vibration or damage in the shift log.

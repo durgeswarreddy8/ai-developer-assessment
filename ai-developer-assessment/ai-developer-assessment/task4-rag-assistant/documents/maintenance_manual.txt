@@ -1,0 +1,9 @@
+Industrial Conveyor Belt CB-200: Maintenance Manual (sample document)
+
+Belt tension: Inspect belt tension regularly. A loose belt can slip or flap. An over-tight belt puts extra load on bearings and the motor. Adjust tension only with the conveyor stopped and isolated.
+
+Rollers and pulleys: Check roller alignment and make sure every roller turns freely. Remove material build-up from rollers and pulleys, because build-up causes uneven running.
+
+Lubrication: Lubricate bearings and other moving components as specified by the manufacturer. Do not over-grease. Never apply lubricant to the belt surface.
+
+Before repairs: Stop the equipment and complete lockout/tagout before performing any repair.

@@ -1,0 +1,13 @@
+Conveyor Troubleshooting Guide (sample document)
+
+Problem: Belt vibration.
+Likely causes: incorrect belt tension, misaligned or seized rollers, worn bearings, material build-up on pulleys, loose mounting bolts, or a damaged belt splice.
+Actions: Stop the conveyor and isolate power. Check belt tension. Inspect roller alignment and rotation. Check bearings for play or noise. Clean pulleys. Tighten loose fasteners. Inspect the splice.
+
+Problem: Belt tracking to one side.
+Likely causes: misaligned pulleys or idlers, or off-centre loading.
+Actions: Square the pulleys and idlers to the frame and load material at the centre of the belt.
+
+Problem: Motor overheating.
+Likely causes: overload, blocked cooling vents, or excessive belt tension.
+Actions: Reduce the load, clean the vents and check tension. Escalate to an electrician if overheating continues.
